@@ -1,5 +1,4 @@
 # Satellite Observations
-
 Satellite remote sensing provides global, synoptic observations of ocean surface properties essential for understanding ocean dynamics, monitoring climate variability, and improving ocean forecasts through data assimilation.
 
 ## 🔵 Sea Surface Salinity (SSS)
@@ -7,9 +6,9 @@ Satellite remote sensing provides global, synoptic observations of ocean surface
 **What it measures**: Ocean surface salinity in the top ~1 cm using L-band microwave radiometry
 
 **Primary missions**:
-- [[SMAP (NASA) - 2015-present]]
-- [[SMOS (ESA) -  2009-present]]
-- [[Aquarius (NASA) - 2011-2015 (archived)]]
+- SMAP (NASA) - 2015-present
+- SMOS (ESA) -  2009-present
+- Aquarius (NASA) - 2011-2015 (archived)
 
 **Typical accuracy**: ±0.2 psu (monthly averaged)
 
@@ -71,4 +70,6 @@ https://data.marine.copernicus.eu/product/SEALEVEL_GLO_PHY_L3_NRT_008_044
 
 **Update frequency**: Daily – 11:30; 2-hourly: 11:30Several-time-daily
 
----
+
+## 🔵 Sea Surface Temperature (SST)
+
