@@ -1,7 +1,6 @@
 Welcome to the Ocean Observations for Ocean Data Assimilation (ODAS) wiki!
 
-This wiki provides comprehensive information about ocean observation platforms, data access methods, quality control procedures, and best practices for integrating observational data into the ODAS.
-
+This wiki provides comprehensive information on ocean observation platforms, data access methods, quality control procedures, and best practices for integrating observational data into the ODAS. The data are processed and used in the GEOS-S2S-3 system.
 ## Overview
 
 This resource consolidates information about various ocean observation platforms, from in-situ to satellite measurements, and provides guidance on data acquisition, quality control, and usage.
