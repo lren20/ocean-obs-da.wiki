@@ -1,34 +1,6 @@
 # Satellite Observations
 Satellite remote sensing provides global, synoptic observations of ocean surface properties essential for understanding ocean dynamics, monitoring climate variability, and improving ocean forecasts through data assimilation.
 
-## 🔵 Sea Surface Salinity (SSS)
-
-**What it measures**: Ocean surface salinity in the top ~1 cm using L-band microwave radiometry
-
-### Soil Moisture Active Passive (SMAP) - NASA: 2015-present
- - Data Access: NASA/JPL SMAP Level 2B CAP Sea Surface Salinity
-
-   https://podaac.jpl.nasa.gov/dataset/SMAP_JPL_L2B_SSS_CAP_V5
- - Data format: HDF5
- - Spatial extent: Global Ocean - Lat -90° to 90° Lon -180° to 180°
- - Spatial resolution: ~60km
- - Update frequency: Daily  
-### SMOS (ESA): 2009-present
- - Data Access: 
-
-   https://podaac.jpl.nasa.gov/dataset/SMAP_JPL_L2B_SSS_CAP_V5
- - Data format: 
- - Spatial extent: Global Ocean - Lat -90° to 90° Lon -180° to 180°
- - Spatial resolution: 
- - Update frequency: Daily  
-### Aquarius (NASA) - 2011-2015 (archived)
-
-**Typical accuracy**: ±0.2 psu (monthly averaged)
-
-**Data latency**: 1-3 days (NRT) 
-
-**Spatial resolution**: 40-60 km
-
 ## 🔵 Sea Surface Height Altimetry (SSH)
 
 ### Historical Missions (Retired)
@@ -83,6 +55,32 @@ https://data.marine.copernicus.eu/product/SEALEVEL_GLO_PHY_L3_NRT_008_044
 
 **Update frequency**: Daily
 
+## 🔵 Sea Surface Salinity (SSS)
 
+**What it measures**: Ocean surface salinity in the top ~1 cm using L-band microwave radiometry
+
+### Soil Moisture Active Passive (SMAP) - NASA: 2015-present
+ - Data Access: NASA/JPL SMAP Level 2B CAP Sea Surface Salinity
+
+   https://podaac.jpl.nasa.gov/dataset/SMAP_JPL_L2B_SSS_CAP_V5
+ - Data format: HDF5
+ - Spatial extent: Global Ocean - Lat -90° to 90° Lon -180° to 180°
+ - Spatial resolution: ~60km
+ - Update frequency: Daily  
+### SMOS (ESA): 2009-present
+ - Data Access: 
+
+   https://podaac.jpl.nasa.gov/dataset/SMAP_JPL_L2B_SSS_CAP_V5
+ - Data format: 
+ - Spatial extent: Global Ocean - Lat -90° to 90° Lon -180° to 180°
+ - Spatial resolution: 
+ - Update frequency: Daily  
+### Aquarius (NASA) - 2011-2015 (Retired)
+
+**Typical accuracy**: ±0.2 psu (monthly averaged)
+
+**Data latency**: 1-3 days (NRT) 
+
+**Spatial resolution**: 40-60 km
 ## 🔵 Sea Surface Temperature (SST)
 
