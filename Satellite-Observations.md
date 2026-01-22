@@ -63,15 +63,17 @@ https://data.marine.copernicus.eu/product/SEALEVEL_GLO_PHY_L3_NRT_008_044
  - Data Access: NASA/JPL SMAP Level 2B CAP Sea Surface Salinity
 
    https://podaac.jpl.nasa.gov/dataset/SMAP_JPL_L2B_SSS_CAP_V5
- - Data format: HDF5
+ - Data format: 
  - Spatial extent: Global Ocean - Lat -90° to 90° Lon -180° to 180°
  - Spatial resolution: ~60km
  - Update frequency: Daily  
-### SMOS (ESA): 2009-present
- - Data Access: 
+ - Reference: Boutin J., Vergely J.L., Marchand S., D'Amico F., Hasson A., Kolodziejczyk Nicolas, Reul Nicolas, Reverdin G., Vialard J. (2018). New SMOS Sea Surface Salinity with reduced systematic errors and improved variability. Remote Sensing of Environment, 214, 115-134.
+### Soil Moisture and Ocean Salinity (SMOS) - ESA: 2009-present
+ - Data Access: CATDS-PDC L3OS 2Q - Debiased daily valid ocean salinity values product from SMOS satellite
 
-   https://podaac.jpl.nasa.gov/dataset/SMAP_JPL_L2B_SSS_CAP_V5
- - Data format: 
+
+   ftp.ifremer.fr (login ext-catds-cpdc, passwd catds2010)
+ - Data format: NETCDF-4
  - Spatial extent: Global Ocean - Lat -90° to 90° Lon -180° to 180°
  - Spatial resolution: 
  - Update frequency: Daily  
