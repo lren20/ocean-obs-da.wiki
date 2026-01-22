@@ -5,10 +5,23 @@ Satellite remote sensing provides global, synoptic observations of ocean surface
 
 **What it measures**: Ocean surface salinity in the top ~1 cm using L-band microwave radiometry
 
-**Primary missions**:
-- SMAP (NASA) - 2015-present
-- SMOS (ESA) -  2009-present
-- Aquarius (NASA) - 2011-2015 (archived)
+### Soil Moisture Active Passive (SMAP) - NASA: 2015-present
+ - Data Access: NASA/JPL SMAP Level 2B CAP Sea Surface Salinity
+
+   https://podaac.jpl.nasa.gov/dataset/SMAP_JPL_L2B_SSS_CAP_V5
+ - Data format: HDF5
+ - Spatial extent: Global Ocean - Lat -90° to 90° Lon -180° to 180°
+ - Spatial resolution: ~60km
+ - Update frequency: Daily  
+### SMOS (ESA): 2009-present
+ - Data Access: 
+
+   https://podaac.jpl.nasa.gov/dataset/SMAP_JPL_L2B_SSS_CAP_V5
+ - Data format: 
+ - Spatial extent: Global Ocean - Lat -90° to 90° Lon -180° to 180°
+ - Spatial resolution: 
+ - Update frequency: Daily  
+### Aquarius (NASA) - 2011-2015 (archived)
 
 **Typical accuracy**: ±0.2 psu (monthly averaged)
 
@@ -32,18 +45,18 @@ Satellite remote sensing provides global, synoptic observations of ocean surface
 
 ### Currently Active Missions (2026)
 
-| Mission | Agency | Launch | Status | Orbit Height | Repeat Cycle | Accuracy | Technology | 
-|---------|--------|--------|--------|--------------|--------------|----------|------------|
-| **Sentinel-6 MF** | ESA/NASA/NOAA | Nov 2020 | ✅ Operational | 1,336 km | 9.9 days | ±2 cm | SAR+Conv | 
-| **Jason-3** | NASA/NOAA/CNES | Jan 2016 | ✅ Operational | 1,336 km | 9.9 days | ±2-3 cm | Conventional |
-| **Sentinel-3A** | ESA/EUMETSAT | Feb 2016 | ✅ Operational | 814 km | 27 days | ±3-4 cm | SAR | 
-| **Sentinel-3B** | ESA/EUMETSAT | Apr 2018 | ✅ Operational | 814 km | 27 days | ±3-4 cm | SAR | 
-| **SARAL/AltiKa** | CNES/ISRO | Feb 2013 | ✅ Operational | 800 km | Geodetic | ±3 cm | Ka-band | 
-| **SWOT** | NASA/CNES | Dec 2022 | ✅ Operational | 891 km | 21 days | ±2-5 cm | KaRIn | 
-| **HY-2B** | CNSA | Oct 2018 | ✅ Operational | 973 km | 14 days | ±4-5 cm | Conventional | 
-| **HY-2C** | CNSA | Sep 2020 | ✅ Operational | 973 km | 14 days | ±4-5 cm | Conventional | 
-| **HY-2D** | CNSA | May 2021 | ✅ Operational | 973 km | 14 days | ±4-5 cm | Conventional | 
-| **CryoSat-2** | ESA | Apr 2010 | ✅ Ice/Ocean | 717 km | Non-repeat | ±5 cm | SAR/SARIn | 
+| Mission | Agency | Launch | Status | Orbit Height | Repeat Cycle | Accuracy |
+|---------|--------|--------|--------|--------------|--------------|----------|
+| **Sentinel-6 MF** | ESA/NASA/NOAA | Nov 2020 | ✅ Operational | 1,336 km | 9.9 days | ±2 cm | 
+| **Jason-3** | NASA/NOAA/CNES | Jan 2016 | ✅ Operational | 1,336 km | 9.9 days | ±2-3 cm |
+| **Sentinel-3A** | ESA/EUMETSAT | Feb 2016 | ✅ Operational | 814 km | 27 days | ±3-4 cm | 
+| **Sentinel-3B** | ESA/EUMETSAT | Apr 2018 | ✅ Operational | 814 km | 27 days | ±3-4 cm | 
+| **SARAL/AltiKa** | CNES/ISRO | Feb 2013 | ✅ Operational | 800 km | Geodetic | ±3 cm | 
+| **SWOT** | NASA/CNES | Dec 2022 | ✅ Operational | 891 km | 21 days | ±2-5 cm |
+| **HY-2B** | CNSA | Oct 2018 | ✅ Operational | 973 km | 14 days | ±4-5 cm | 
+| **HY-2C** | CNSA | Sep 2020 | ✅ Operational | 973 km | 14 days | ±4-5 cm | 
+| **HY-2D** | CNSA | May 2021 | ✅ Operational | 973 km | 14 days | ±4-5 cm | 
+| **CryoSat-2** | ESA | Apr 2010 | ✅ Ice/Ocean | 717 km | Non-repeat | ±5 cm |
 
 ### Future/Planned Missions
 
@@ -68,7 +81,7 @@ https://data.marine.copernicus.eu/product/SEALEVEL_GLO_PHY_L3_NRT_008_044
 
 **Spatial resolution**: 7 × 7 km
 
-**Update frequency**: Daily – 11:30; 2-hourly: 11:30Several-time-daily
+**Update frequency**: Daily
 
 
 ## 🔵 Sea Surface Temperature (SST)
