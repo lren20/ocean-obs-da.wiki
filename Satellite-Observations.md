@@ -85,79 +85,87 @@ https://data.marine.copernicus.eu/product/SEALEVEL_GLO_PHY_L3_NRT_008_044
 
 **Spatial resolution**: 40-60 km
 ## 🔵 Sea Surface Temperature (SST)
-'''What it measures''': Ocean surface temperature in the top few millimeters of the ocean, typically using infrared and microwave radiometry.
 
-=== Advanced Very High Resolution Radiometer (AVHRR) - NOAA: 1981-present ===
-* '''Data Access''': [https://coastwatch.noaa.gov/ NOAA/NESDIS AVHRR Sea Surface Temperature]
-* '''Data format''': NetCDF, HDF
-* '''Spatial extent''': Global Ocean - Lat -90° to 90° Lon -180° to 180°
-* '''Spatial resolution''': ~1 km
-* '''Update frequency''': Daily
-* '''Reference''': Reynolds, R. W., & Smith, T. M. (1994). Improved Global Sea Surface Temperature Analysis. ''Journal of Climate'', 7(5), 929-948.
+'''What it measures''': Ocean surface temperature in the top few millimeters, typically retrieved using infrared and microwave radiometry.
 
-=== Moderate Resolution Imaging Spectroradiometer (MODIS) - NASA: 2000-present ===
+### Moderate Resolution Imaging Spectroradiometer (MODIS) – NASA (2000–present) ===
 * '''Data Access''': [https://earthdata.nasa.gov/ MODIS/Aqua Sea Surface Temperature]
 * '''Data format''': HDF, GeoTIFF
-* '''Spatial extent''': Global Ocean - Lat -90° to 90° Lon -180° to 180°
-* '''Spatial resolution''': ~1 km (Level 1A), ~4 km (Level 2)
+* '''Spatial extent''': Global ocean (Latitude: −90° to 90°, Longitude: −180° to 180°)
+* '''Spatial resolution''': ~1 km (Level 1), ~4 km (Level 2)
 * '''Update frequency''': Daily
-* '''Reference''': Huang, D., & Lee, M. (2018). The MODIS Sea Surface Temperature Product: A Review of Its Applications and Future Directions. ''Remote Sensing'', 10(12), 1903.
+* '''Reference''': Huang, D., & Lee, M. (2018). Remote Sensing, 10(12), 1903.
 
+### Advanced Very High Resolution Radiometer (AVHRR) – NOAA (1981–present) ===
+* '''Data Access''': [https://coastwatch.noaa.gov/ NOAA/NESDIS AVHRR SST]
+* '''Data format''': NetCDF, HDF
+* '''Spatial extent''': Global ocean (Latitude: −90° to 90°, Longitude: −180° to 180°)
+* '''Spatial resolution''': ~1 km
+* '''Update frequency''': Daily
+* '''Reference''': Reynolds, R. W., & Smith, T. M. (1994). Journal of Climate, 7(5), 929–948.
 
-=== Visible Infrared Imaging Radiometer Suite (VIIRS) - NOAA/NASA: 2011-present ===
-* '''Data Access''': [https://coastwatch.noaa.gov/cwn/products/acspo-global-sst-viirs.html NOAA CoastWatch ACSPO Global SST from VIIRS]
-* '''Data format''': NetCDF4 (GHRSST-compliant L2P and L3U)
-* '''Spatial extent''': Global Ocean
-* '''Spatial resolution''': Native swath and gridded products; CoastWatch also provides ~750 m sector products and ~4 km global mapped products
-* '''Update frequency''': Daily / near-real-time granules
-* '''Reference''': NOAA CoastWatch ACSPO VIIRS SST documentation.
+### Visible Infrared Imaging Radiometer Suite (VIIRS) – NOAA/NASA (2011–present) ===
+* '''Data Access''': [https://coastwatch.noaa.gov/ NOAA CoastWatch VIIRS SST]
+* '''Data format''': NetCDF4 (GHRSST-compliant)
+* '''Spatial extent''': Global ocean
+* '''Spatial resolution''': ~750 m (regional), ~4 km (global mapped)
+* '''Update frequency''': Daily / near real time
+* '''Reference''': NOAA CoastWatch ACSPO documentation.
 
-=== Advanced Microwave Scanning Radiometer 2 (AMSR2) - JAXA: 2012-present ===
+### Advanced Microwave Scanning Radiometer 2 (AMSR2) – JAXA (2012–present) ===
 * '''Data Access''': [https://www.eorc.jaxa.jp/AMSR/download/ JAXA AMSR Data Catalog]
 * '''Data format''': HDF5
-* '''Spatial extent''': Global Ocean
-* '''Spatial resolution''': Sensor/product dependent
+* '''Spatial extent''': Global ocean
+* '''Spatial resolution''': ~25–50 km
 * '''Update frequency''': Daily
-* '''Reference''': JAXA AMSR data documentation.
+* '''Reference''': JAXA AMSR documentation.
 
-=== Sentinel-3 Sea and Land Surface Temperature Radiometer (SLSTR) - ESA/Copernicus: 2016-present ===
-* '''Data Access''': [https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-3 Copernicus Sentinel-3 Data Space]
+### Sentinel-3 Sea and Land Surface Temperature Radiometer (SLSTR) – ESA (2016–present) ===
+* '''Data Access''': [https://dataspace.copernicus.eu/ Sentinel-3 Data Space]
 * '''Data format''': NetCDF
-* '''Spatial extent''': Global Ocean
-* '''Spatial resolution''': ~1 km grid for Level-2 water surface temperature products
+* '''Spatial extent''': Global ocean
+* '''Spatial resolution''': ~1 km
 * '''Update frequency''': Daily
-* '''Reference''': Sentinel-3 SLSTR Water Surface Temperature product documentation.
+* '''Reference''': Donlon, C. J., et al. (2012). Remote Sensing of Environment, 120, 1–11.
 
-=== GOES-East / GOES-West Advanced Baseline Imager (ABI) - NOAA: 2017-present ===
-* '''Data Access''': [https://coastwatch.noaa.gov/cwn/product-families/sea-surface-temperature.html NOAA CoastWatch SST Products]
+### GOES-East / GOES-West Advanced Baseline Imager (ABI) – NOAA (2017–present) ===
+* '''Data Access''': [https://coastwatch.noaa.gov/ NOAA CoastWatch SST]
 * '''Data format''': NetCDF4 (GHRSST-compliant)
-* '''Spatial extent''': Regional to basin-scale coverage from geostationary orbit
-* '''Spatial resolution''': Product dependent
+* '''Spatial extent''': Regional (Americas, Atlantic, Pacific)
+* '''Spatial resolution''': ~2 km
 * '''Update frequency''': Near real time
 * '''Reference''': NOAA ACSPO ABI SST documentation.
 
-=== Himawari-8/9 Advanced Himawari Imager (AHI) - JMA/NOAA distribution: 2015-present ===
-* '''Data Access''': [https://coastwatch.noaa.gov/cwn/products/acspo-global-sst-ahi.html NOAA CoastWatch ACSPO Global SST from AHI]
+### Himawari-8/9 Advanced Himawari Imager (AHI) – JMA (2015–present) ===
+* '''Data Access''': [https://coastwatch.noaa.gov/ NOAA CoastWatch AHI SST]
 * '''Data format''': NetCDF4 (GHRSST-compliant)
-* '''Spatial extent''': Indo-Pacific / Western Pacific geostationary coverage
-* '''Spatial resolution''': Product dependent
+* '''Spatial extent''': Indo-Pacific region
+* '''Spatial resolution''': ~2 km
 * '''Update frequency''': Near real time
 * '''Reference''': NOAA ACSPO AHI SST documentation.
 
 === Typical Accuracy ===
-* '''MODIS''': ±0.2°C
-* '''AVHRR''': ±0.3°C
-* '''Sentinel-3 SLSTR''': ~high-accuracy SST product
-* '''VIIRS''': sensor/product dependent
-* '''AMSR2''': sensor/product dependent
-* '''GOES ABI''': sensor/product dependent
-* '''Himawari AHI''': sensor/product dependent
+* '''MODIS''': ~±0.2 °C
+* '''AVHRR''': ~±0.3 °C
+* '''VIIRS''': ~±0.2 °C
+* '''Sentinel-3 (SLSTR)''': ~±0.1 °C
+* '''AMSR2''': ~±0.5 °C
+* '''Geostationary (ABI/AHI)''': ~±0.2–0.5 °C
 
 === Data Latency ===
-* '''MODIS''': 1-3 days (NRT)
-* '''AVHRR''': 1-7 days (NRT)
-* '''Sentinel-3 SLSTR''': typically short-latency operational distribution
-* '''VIIRS''': near-real-time granules available
-* '''AMSR2''': product dependent
-* '''GOES ABI''': ~2-6 hours (NRT)
-* '''Himawari AHI''': ~2-6 hours (NRT)
+* '''MODIS''': ~1–3 days (near real time)
+* '''AVHRR''': ~1–7 days (near real time)
+* '''VIIRS''': Near real time (hours)
+* '''AMSR2''': ~1–2 days
+* '''Sentinel-3 (SLSTR)''': ~1–2 days
+* '''GOES ABI''': ~2–6 hours
+* '''Himawari AHI''': ~2–6 hours
+
+=== Spatial Resolution Summary ===
+* '''MODIS''': ~1–4 km
+* '''AVHRR''': ~1 km
+* '''VIIRS''': ~750 m–4 km
+* '''AMSR2''': ~25–50 km
+* '''Sentinel-3 (SLSTR)''': ~1 km
+* '''GOES ABI''': ~2 km
+* '''Himawari AHI''': ~2 km
